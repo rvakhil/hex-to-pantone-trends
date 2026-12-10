@@ -3,6 +3,86 @@
   "updated": "2026-12-10",
   "themes": [
     {
+      "id": "wgsn-coloro-coty-2028",
+      "source": "WGSN × Coloro",
+      "title": "Colour of the Year 2028 — Radiant Earth",
+      "season": "2028",
+      "category": "all",
+      "published": "2026-03-19",
+      "url": "https://www.wgsn.com/en/wgsn/press/press-releases/wgsn-and-coloro-announce-colour-year-2028",
+      "note": "A warm, dependable neutral chosen by WGSN and Coloro. Published as a Coloro code; shown as the nearest Pantone (approximate). The code was confirmed in one fetched source only (Cosmetics Business).",
+      "colors": [
+        {"name": "Radiant Earth", "coloro": "017-42-31"}
+      ]
+    },
+    {
+      "id": "wgsn-coloro-aw2829",
+      "source": "WGSN × Coloro",
+      "title": "Key Colours — Autumn/Winter 2028/29",
+      "season": "AW28/29",
+      "category": "all",
+      "published": "2026-10-14",
+      "url": "https://fashionunited.com/news/fashion/from-bloodstone-to-liminal-yellow-wgsn-and-coloro-unveil-five-key-colours-for-aw28-29/2026101475170",
+      "note": "Five key colours with Coloro codes; shown as the nearest Pantone (approximate). All codes come from a single source (FashionUnited coverage of the WGSN announcement).",
+      "colors": [
+        {"name": "Bloodstone", "coloro": "011-27-26"},
+        {"name": "Liminal Yellow", "coloro": "046-75-28"},
+        {"name": "Elemental Verdigris", "coloro": "091-55-12"},
+        {"name": "Healing Turmeric", "coloro": "030-70-36"},
+        {"name": "Smoky Amethyst", "coloro": "146-36-10"}
+      ]
+    },
+    {
+      "id": "heimtextil-2728",
+      "source": "Heimtextil",
+      "title": "Heimtextil Trends 27/28 — Home-Maxxing",
+      "season": "2027/28",
+      "category": "home",
+      "published": "2026-09-07",
+      "url": "https://heimtextil.messefrankfurt.com/frankfurt/en/press/press-releases/heimtextil/heimtextil-2027-trends-home-maxxing.html",
+      "note": "Three directions (Staged Competence, Inside Out, Hyper Presence) with cool blues and greens, charcoal, red, violet, rust, ochre and dusty pink named publicly, plus an acid yellow accent. Colour codes are only in the official trend material: import the palette (.ase or .csv) to add the exact colours here.",
+      "colors": []
+    },
+    {
+      "id": "pantone-nyfw-aw26",
+      "source": "Pantone",
+      "title": "Fashion Color Trend Report — New York Fashion Week",
+      "season": "AW26",
+      "category": "textile",
+      "published": "2026-02-11",
+      "url": "https://fashionunited.com/news/fashion/pantone-nyfw-colour-palette-for-aw26-is-invigorating-and-refreshing/2026021170536",
+      "note": "The ten standout colours from Pantone's Autumn/Winter 2026/27 report. Codes agree between FashionUnited and W3Schools.",
+      "colors": [
+        {"name": "Muted Clay", "system": "TCX", "code": "16-1330"},
+        {"name": "Neptune Green", "system": "TCX", "code": "14-6017"},
+        {"name": "Green Envy", "system": "TCX", "code": "16-0541"},
+        {"name": "Arabian Spice", "system": "TCX", "code": "19-1245"},
+        {"name": "Foxglove", "system": "TCX", "code": "16-1710"},
+        {"name": "Festival Fuchsia", "system": "TCX", "code": "19-2434"},
+        {"name": "Red Mahogany", "system": "TCX", "code": "19-1521"},
+        {"name": "Acacia", "system": "TCX", "code": "13-0640"},
+        {"name": "All Aboard", "system": "TCX", "code": "17-4140"},
+        {"name": "Burnt Olive", "system": "TCX", "code": "18-0521"}
+      ]
+    },
+    {
+      "id": "pantone-nyfw-aw26-classics",
+      "source": "Pantone",
+      "title": "Fashion Color Trend Report — Seasonless Classics",
+      "season": "AW26",
+      "category": "textile",
+      "published": "2026-02-11",
+      "url": "https://fashionunited.com/news/fashion/pantone-nyfw-colour-palette-for-aw26-is-invigorating-and-refreshing/2026021170536",
+      "note": "The five seasonless neutrals from the same Autumn/Winter 2026/27 report. Codes agree between FashionUnited and W3Schools.",
+      "colors": [
+        {"name": "Egret", "system": "TCX", "code": "11-0103"},
+        {"name": "Candied Ginger", "system": "TCX", "code": "15-1213"},
+        {"name": "Toffee", "system": "TCX", "code": "18-1031"},
+        {"name": "Underworld", "system": "TCX", "code": "17-4005"},
+        {"name": "Poseidon", "system": "TCX", "code": "19-4033"}
+      ]
+    },
+    {
       "id": "pantone-coty-2027",
       "source": "Pantone",
       "title": "Pantone Color of the Year 2027 — Aqua Splash",
